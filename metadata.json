@@ -1,0 +1,6 @@
+{
+  "name": "VYGRAM — Share Your World",
+  "description": "Cross-platform social media platform for photography, vertical Reels, 24-hour Stories, real-time messaging, creator monetization, and community moderation.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
